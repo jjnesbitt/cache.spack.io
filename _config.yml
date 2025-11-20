@@ -29,6 +29,7 @@ exclude:
   - package-lock.json
   - spack-db
   - venv
+  - _cache
 
 livereload: true
 
